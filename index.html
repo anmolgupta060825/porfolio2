@@ -1,0 +1,1702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anmol Gupta | Portfolio</title>
+  
+  <link rel="icon" type="image/png" href="Image/photo.png"><script async src="https://www.googletagmanager.com/gtag/js?id=G-7M5BSF0L7H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-7M5BSF0L7H');
+</script>
+  
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f172a">
+  
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent2: #22c55e;
+      --border: #1f2937;
+      --neon-purple: #c026d3; 
+    }
+
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #020617, #0f172a);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 24px 0;
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(10px);
+      background: rgba(2, 6, 23, 0.75);
+      border-bottom: 1px solid var(--border);
+      z-index: 100;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 2rem;
+      font-weight: 700;
+      color: white;
+      letter-spacing: 1px;
+    }
+    
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .hero {
+      padding: 100px 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 14px;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 999px;
+      color: var(--accent);
+      margin-bottom: 18px;
+      background: rgba(56, 189, 248, 0.08);
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 650px;
+      margin-bottom: 24px;
+      text-align: justify;
+      line-height: 1.9;
+      letter-spacing: 0.3px;
+    }
+
+    .hero-content h2 {
+      margin-bottom: 25px;
+      font-size: 2.2rem;
+      color: white;
+    }
+    
+    .card p{
+      text-align: justify;
+      line-height: 1.8;
+    }
+    
+    .buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      transition: 0.3s ease;
+    }
+
+    .btn.primary {
+      background: linear-gradient(90deg, #38bdf8, #0ea5e9);
+      color: #020617;
+      border-radius: 30px;
+      padding: 12px 28px;
+      box-shadow: 0 0 15px rgba(56, 189, 248, 0.4);
+    }
+    
+    .btn.primary:hover {
+      box-shadow: 0 0 25px rgba(56, 189, 248, 0.6);
+      text-decoration: none;
+    }
+    
+    .btn.secondary {
+      border-radius: 30px;
+      padding: 12px 28px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(255,255,255,0.03);
+      color: white;
+    }
+    
+    .btn.secondary:hover {
+      background: rgba(255,255,255,0.08);
+      text-decoration: none;
+    }
+
+    .profile-card {
+      background: rgba(17,24,39,.95);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 35px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0,0,0,.25);
+    }
+    
+    .profile-card h3 {
+      margin-bottom: 10px;
+    }
+
+    .profile-card p,
+    .profile-card li {
+      color: var(--muted);
+    }
+
+    section {
+      padding: 40px 0;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 24px;
+      color: #ffffff;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+    }
+
+    /* --- ENLARGED ARROW SIZE --- */
+    .section-title::before {
+      content: '>';
+      color: var(--neon-purple);
+      margin-right: 12px;
+      font-family: 'Courier New', Courier, monospace; 
+      font-weight: 900;
+      font-size: 1.4em; /* Made arrow much larger */
+      line-height: 0.8; /* Prevents vertical stretching */
+      text-shadow: 0 0 15px rgba(192, 38, 211, 0.7); 
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: rgba(17, 24, 39, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      transition: 0.3s;
+    }
+    
+    .card:hover {
+      border-color: #38bdf8;
+      transform: translateY(-5px);
+    }
+
+    /* Card container positioning for badges */
+.card {
+  position: relative; /* Needed for absolute positioning of child badge */
+}
+
+/* Live Badge Styling */
+.badge-live {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid rgba(239, 68, 68, 0.5);
+  color: #f87171;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+  line-height: 1;
+}
+
+/* Pulsing Red Dot */
+.badge-live::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  background-color: #ef4444;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #ef4444;
+  animation: pulseDot 1.5s infinite ease-in-out;
+}
+
+@keyframes pulseDot {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.35);
+    opacity: 0.4;
+  }
+}
+    
+    .card h3 {
+      margin-bottom: 10px;
+      color: white;
+    }
+
+    .card p,
+    .card li {
+      color: var(--muted);
+    }
+
+    ul {
+      padding-left: 18px;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .tag {
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.1);
+      border: 1px solid rgba(34, 197, 94, 0.25);
+      color: #bbf7d0;
+      font-size: 0.92rem;
+    }
+
+    .social-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .social-card {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      background: rgba(17, 24, 39, 0.6);
+      border: 1px solid var(--border);
+      padding: 22px 20px;
+      border-radius: 12px;
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .social-card:hover {
+      background: rgba(30, 41, 59, 0.8);
+      border-color: var(--accent);
+      transform: translateY(-5px);
+      text-decoration: none;
+    }
+
+    .icon-box {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transition: transform 0.3s ease;
+    }
+
+    .social-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .social-info h4 {
+      color: white;
+      font-size: 1.05rem;
+      margin: 0;
+    }
+
+    .social-info p {
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin: 0 !important;
+    }
+
+    .icon-box.linkedin { color: #0077b5; }
+    .icon-box.instagram { color: #e1306c; }
+    .icon-box.email { color: #ea4335; }
+    .icon-box.github { color: #ffffff; }
+
+    footer {
+      padding: 28px 0 40px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      margin-top: 30px;
+    }
+
+    .edu-card {
+      position: relative;
+      background: #1f2937; 
+      border-radius: 12px;
+      margin-bottom: 18px;
+      border: 1px solid #374151;
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+
+    .edu-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      width: 100%;
+      height: 5px; 
+      background: linear-gradient(90deg, #00f2fe, #4facfe); 
+      opacity: 0; 
+      transition: opacity 0.3s ease;
+      z-index: 10;
+    }
+    
+    .edu-card[open] {
+      background: #1f2937; 
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+      border-color: #4b5563; 
+    }
+
+    .edu-card[open]::before {
+      opacity: 1; 
+    }
+
+    .edu-card summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 24px;
+      position: relative;
+      z-index: 11;
+    }
+    
+    .edu-card summary::-webkit-details-marker {
+      display: none;
+    }
+    
+    .edu-header {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .edu-logo {
+      width: 45px;
+      height: 45px;
+      border-radius: 12%;
+      object-fit: contain;
+      background: white;
+      padding: 4px;
+    }
+
+    .edu-school-name {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: white;
+    }
+
+    .edu-content {
+      padding: 0 24px 24px;
+      color: #d1d5db;
+      line-height: 1.8;
+      text-align: justify;
+      overflow: hidden;
+      animation: slideDown 0.3s ease;
+    }
+
+    .edu-content p {
+      margin-bottom: 8px; 
+      font-size: 1rem;
+    }
+
+    .edu-content p strong {
+      color: #e5e7eb; 
+    }
+
+/* Badge & Featured Layout Styles */
+.badge {
+    background: rgba(251, 191, 36, 0.2);
+    color: #fbbf24;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    display: inline-block;
+    align-self: flex-start;
+    border: 1px solid #fbbf24;
+    margin-bottom: 10px;
+}
+.cert-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+
+
+    
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    html {
+      scroll-behavior: smooth;
+    }
+
+    :target {
+      scroll-margin-top: 100px;
+    }
+
+    .hero-name {
+      font-size: clamp(3.5rem, 8vw, 6.5rem);
+      font-weight: 900;
+      line-height: 1.05;
+      margin-bottom: 15px;
+      letter-spacing: -2px;
+    }
+    .hero-name span.first {
+      color: white;
+      display: block;
+    }
+    .hero-name span.last {
+      color: var(--accent);
+      display: block;
+    }
+
+    .typewriter-container {
+      color: var(--accent);
+      font-family: monospace;
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+      display: flex;
+      align-items: center;
+    }
+    
+    .typewriter-container .dot {
+      color: var(--muted);
+      margin: 0 10px;
+    }
+    
+    .cursor {
+      display: inline-block;
+      width: 8px;
+      height: 1.2em;
+      background-color: var(--accent);
+      margin-left: 4px;
+      animation: blink 1s step-end infinite;
+    }
+    
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+
+    /* --- STATS BOX FIXED (Dark Inside, Colorful Border) --- */
+    .stats-box {
+      display: flex;
+      background: linear-gradient(#111827, #111827) padding-box,
+                  linear-gradient(90deg, #38bdf8, #22c55e, #eab308, #ef4444, #c026d3) border-box;
+      border: 2px solid transparent;
+      border-radius: 16px;
+      padding: 20px 0;
+      margin-top: 40px;
+      max-width: 600px;
+      justify-content: space-evenly;
+    }
+    
+    .stat-item {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+      border-right: 1px solid #38bdf8;
+      flex: 1;
+    }
+    
+    .stat-item:last-child {
+      border-right: none;
+    }
+    
+    .stat-item h4 {
+      font-size: 1.6rem;
+      color: white;
+      margin-bottom: 4px;
+    }
+    
+    .stat-item p {
+      font-size: 0.65rem !important;
+      color: var(--muted) !important;
+      letter-spacing: 1px;
+      margin: 0 !important;
+      text-transform: uppercase;
+    }
+
+    .circle-wrapper {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      width: 100%;
+      height: 100%;
+      min-height: 400px;
+      margin-top: -50px; 
+    }
+
+
+ 
+    .rotating-ring {
+      position: absolute;
+      width: 320px;
+      height: 320px;
+      border-radius: 50%;
+      border: 1px solid rgba(56, 189, 248, 0.1);
+      border-top: 3px solid var(--accent);
+      border-right: 3px solid #818cf8;
+      animation: rotateSpin 5s linear infinite;
+      box-shadow: 0 0 30px rgba(56, 189, 248, 0.2);
+    }
+
+
+
+    
+    .rotating-ring::before {
+      content: '';
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: var(--accent);
+      border-radius: 50%;
+      top: 14.6%; 
+  left: 14.6%;
+  /* Pulls the dot perfectly onto the center of the border path */
+  transform: translate(-50%, -50%);
+      box-shadow: 0 0 10px var(--accent);
+    }
+
+  
+    .inner-circle {
+      width: 280px;
+      height: 280px;
+      background: #020617;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+      box-shadow: inset 0 0 40px rgba(56, 189, 248, 0.05);
+      border: 1px solid rgba(56, 189, 248, 0.2);
+    }
+
+
+   
+    .inner-circle h2 {
+      font-size: 6.5rem;
+      color: var(--accent);
+      text-shadow: 0 0 20px rgba(56, 189, 248, 0.6);
+      margin: 0;
+      font-weight: 800;
+      letter-spacing: -2px;
+    }
+
+    .profile-img {
+      width: 100%;
+      max-width: 320px;
+      height: auto;
+      border-radius: 16px;
+      border: 4px solid #38bdf8;
+      justify-self: end; 
+      box-shadow: 0 10px 30px rgba(56, 189, 248, 0.15);
+    }
+
+    @keyframes rotateSpin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 20px;
+    }
+
+    .section-header .section-title {
+      margin-bottom: 0;
+    }
+
+    .view-all-link {
+      color: #fb923c; 
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: transform 0.3s ease, color 0.3s ease;
+    }
+
+    .view-all-link:hover {
+      color: #fdba74; 
+      text-decoration: none;
+      transform: translateX(4px); 
+    }
+    
+    @media (max-width: 500px) {
+      .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+    }
+    
+    /* --- SKILLS GRID SPECIFIC CSS --- */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+      gap: 20px;
+    }
+    
+    .skill-card {
+      background: rgba(17, 24, 39, 0.6);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 30px 24px;
+      transition: 0.3s;
+      display: flex;
+      flex-direction: column;
+      height: 100%; /* Ensures equal height per row automatically */
+    }
+    
+    .skill-card:hover {
+      border-color: #38bdf8;
+      transform: translateY(-5px);
+    }
+    
+    .skill-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      margin-bottom: 20px;
+    }
+    
+    /* Unique Circle Colors */
+    .icon-blue { background: linear-gradient(135deg, #60a5fa, #3b82f6); box-shadow: 0 0 15px rgba(59, 130, 246, 0.4); }
+    .icon-green { background: linear-gradient(135deg, #4ade80, #22c55e); box-shadow: 0 0 15px rgba(34, 197, 94, 0.4); }
+    .icon-yellow { background: linear-gradient(135deg, #fde047, #eab308); box-shadow: 0 0 15px rgba(234, 179, 8, 0.4); }
+    .icon-red { background: linear-gradient(135deg, #f87171, #ef4444); box-shadow: 0 0 15px rgba(239, 68, 68, 0.4); }
+    .icon-pink { background: linear-gradient(135deg, #f472b6, #db2777); box-shadow: 0 0 15px rgba(219, 39, 119, 0.4); }
+    .icon-golden { background: linear-gradient(135deg, #fef08a, #d97706); box-shadow: 0 0 15px rgba(217, 119, 6, 0.4); }
+    .icon-orange { background: linear-gradient(135deg, #fb923c, #f97316); box-shadow: 0 0 15px rgba(249, 115, 22, 0.4); }
+
+    .skill-card h3 {
+      color: white;
+      font-size: 1.2rem;
+      margin-bottom: 25px;
+    }
+    
+    .skill-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    
+    .skill-item {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    
+    .skill-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .skill-name {
+      color: #e5e7eb;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    
+    .skill-level {
+      color: #6b7280;
+      font-size: 0.75rem;
+      font-family: monospace;
+      text-transform: capitalize  ;
+    }
+    
+    .progress-track {
+      width: 100%;
+      height: 6px;
+      background: #1f2937;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    
+    .progress-fill {
+      height: 100%;
+      border-radius: 999px;
+    }
+    
+    /* --- NEW SPECIFIC BAR GRADIENTS MATCHING YOUR IMAGE --- */
+    .fill-prog { background: linear-gradient(90deg, #4ade80, #3b82f6); }  /* Green to Blue */
+    .fill-soft { background: linear-gradient(90deg, #3b82f6, #a855f7); }  /* Blue to Purple */
+    .fill-tech { background: linear-gradient(90deg, #eab308, #ef4444); }  /* Yellow to Red */
+    .fill-design { background: linear-gradient(90deg, #ef4444, #c026d3); }/* Red to Purple */
+    .fill-lead { background: linear-gradient(90deg, #9ca3af, #60a5fa); }  /* Silver to Light Blue */
+    .fill-core { background: linear-gradient(90deg, #a855f7, #ec4899); }  /* Purple to Pink */
+
+    .soft-skills-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    
+   .soft-skill-tag {
+      padding: 6px 14px;
+      background: rgba(59, 130, 246, 0.05); /* Very subtle blue background */
+      border: 1px solid rgba(56, 189, 248, 0.3); /* Soft blue border */
+      border-radius: 999px;
+      color: #93c5fd; /* Light blue text */
+      font-size: 0.85rem;
+      transition: all 0.3s ease;
+      cursor: default;
+    }
+
+    .soft-skill-tag:hover {
+      background: rgba(56, 189, 248, 0.15);
+      border-color: #38bdf8; /* Bright blue border on hover */
+      color: #ffffff; /* Text turns white on hover */
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 900px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 800px) {
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      
+      .nav {
+        justify-content: center;
+      }
+      .nav-links {
+        justify-content: center;
+      }
+      .hero p {
+        margin: 0 auto 24px;
+        text-align: center;
+      }
+      .typewriter-container {
+        justify-content: center;
+      }
+      .buttons {
+        justify-content: center;
+      }
+      .stats-box {
+        flex-wrap: wrap;
+        gap: 20px 0;
+        margin: 40px auto 0;
+      }
+      .stat-item {
+        min-width: 40%;
+        border-right: none;
+      }
+      .circle-wrapper {
+        min-height: 300px;
+        margin-top: 0;
+      }
+      .rotating-ring { width: 260px; height: 260px; }
+      .inner-circle { width: 220px; height: 220px; }
+      .inner-circle h2 { font-size: 5rem; }
+      
+      .profile-img {
+        justify-self: center; 
+        margin-top: 30px;
+      }
+    }
+    
+    @media (max-width: 600px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+<link rel="stylesheet" href="fx.css">
+<link rel="stylesheet" href="redesign.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">ANMOL GUPTA</div>
+      <nav class="nav-links">
+        <a href="#about">ABOUT</a>
+        <a href="#education">EDUCATION</a>
+        <a href="#experience">EXPERIENCE</a>
+        <a href="#hackathon">HACKATHON</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#certification">CERTIFICATION</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+
+        <div class="hero-content">
+          <h1 class="hero-name">
+            <span class="first">Anmol</span>
+            <span class="last">Gupta</span>
+          </h1>
+
+          <div class="typewriter-container">
+            &gt; B.Tech CSE Student <span class="dot">•</span> <span id="typewriter"></span><span class="cursor"></span>
+          </div>
+
+          <p>
+            Google Student Ambassador 26 | AI Enthusiast | GEU B.Tech CSE’29 | Java | Python | SQL | C | DSA | Tech Learner - Learning, Building, Evolving | Aspiring Web Developer 
+            | Problem Solver & Innovator | NSS Crew Member.
+          </p>
+
+          <div class="buttons">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn secondary" href="#contact">💬 Contact Me</a>
+          </div>
+
+          <div class="stats-box">
+            <div class="stat-item">
+              <h4>20+</h4>
+              <p>Skills</p>
+            </div>
+            <div class="stat-item">
+              <h4>5+</h4>
+              <p>Internship</p>
+            </div>
+            <div class="stat-item">
+              <h4>3+</h4>
+              <p>Projects Built</p>
+            </div>
+            <div class="stat-item">
+              <h4>20+</h4>
+              <p>Certifications</p>
+            </div>
+            <div class="stat-item">
+              <h4>3+</h4>
+              <p>Hackathons</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="circle-wrapper">
+          <div class="rotating-ring"></div>
+          <div class="inner-circle">
+            <h2>AG</h2>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="hero" id="about">
+      <div class="container hero-grid">
+
+        <div class="hero-content">
+          
+            <h2 class="section-title">About</h2>
+
+            <p>
+                Ambitious Computer Science Engineering undergraduate at Graphic Era Deemed University, Dehradun, currently pursuing a B.Tech in CSE. Passionate about technology and 
+                innovation, with a strong foundation in programming, algorithms, and software development. Served as an NSS member, contributing to community initiatives
+                while developing leadership and teamwork skills.
+
+                <br><br>
+
+                Eager to apply academic knowledge to real-world problems, especially in areas like AI, web development, and data structures. Committed to continuous learning and 
+                professional growth and seeking opportunities to contribute to impactful software development and IT projects.
+            </p>
+        </div>
+
+        <img src="Image/photo.png" alt="Anmol Gupta" class="profile-img">
+      </div>
+    </section>
+
+    
+    <section id="education">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        
+        <details class="edu-card">
+          <summary>
+            <div class="edu-header">
+              <img src="Image/geu.jpeg" alt="GEU Logo" class="edu-logo">
+              <span class="edu-school-name">Graphic Era Deemed University</span>
+            </div>
+          </summary>
+          <div class="edu-content">
+            <p><strong>Degree:</strong> B.Tech in Computer Science Engineering</p>
+            <p><strong>Duration:</strong> 2025 - 2029</p>
+            <p><strong>Location:</strong> Dehradun, Uttarakhand</p>
+            <br>
+            <p><strong>Profile Summary: </strong>Serving as the Class Representative (CR), where I develop leadership, 
+              communication, and team management skills. Actively involved in the National Service Scheme (NSS),
+              which helped me in contributing to community service and social initiatives. Passionate about 
+              programming, software development, problem-solving, and continuously enhancing my technical 
+              skills through projects, certifications, and practical learning experiences.</p>
+            <br>
+            <p><strong>Skills Gained:</strong> Computer Programming, C Programming, Java Programming, 
+              Python Programming, Web Development, Data Structures, Debugging, Artificial Intelligence, 
+              Generative AI, Prompt Engineering, Responsible AI, Ethics AI, Data Analysis, Data Management, 
+              Analytical Skills, Microsoft Office, Canva, Leadership, Team Building, Team Management, Teamwork,
+              Communication, Critical Thinking, Decision-Making, Problem Solving, Public Speaking, 
+              Time Management, Innovation & Creativity.</p>
+          </div>
+        </details>
+        
+        <details class="edu-card">
+          <summary>
+            <div class="edu-header">
+              <img src="Image/kv.jpg" alt="School Logo" class="edu-logo">
+              <span class="edu-school-name">Kendriya Vidyalaya ONGC</span>
+            </div>
+          </summary>
+          <div class="edu-content">
+            <p><strong>Class:</strong> 12th Standard</p>
+            <p><strong>Board:</strong> CBSE</p>
+            <p><strong>Year:</strong> 2024 - 2025</p>
+            <p><strong>Location:</strong> Dehradun, Uttarakhand</p>
+            <br>
+            <p><strong>Profile Summary: </strong>Served as the School Discipline Captain, demonstrating 
+              leadership, responsibility, and organizational skills by maintaining discipline and coordinating with the 
+              school council. Also worked as a Class Monitor, representing students and assisting in classroom management. 
+              Actively participated in school events, leadership activities, and co-curricular programs, which strengthened
+              my communication, teamwork, and problem-solving abilities. Developed a strong foundation in Computer Science 
+              and technology while balancing academics with leadership responsibilities.</p>
+            <br>
+            <p><strong>Skills Gained:</strong> Computer Programming, Java Programming, Python Programming, SQL, Debugging, 
+              Data Management, Microsoft Office, Canva, Leadership, Team Building, Team Management, Teamwork, Communication,
+              Critical Thinking, Decision-Making, Problem Solving, Public Speaking, Time Management, Innovation & Creativity.</p>
+          </div>
+        </details>
+
+        <details class="edu-card">
+          <summary>
+            <div class="edu-header">
+              <img src="Image/stc.jpg" alt="School Logo" class="edu-logo">
+              <span class="edu-school-name">St. Thomas' College</span>
+            </div>
+          </summary>
+          <div class="edu-content">
+            <p><strong>Class:</strong> 10th Standard</p>
+            <p><strong>Board:</strong> ICSE</p>
+            <p><strong>Year:</strong> 2022 - 2023</p>
+            <p><strong>Location:</strong> Dehradun, Uttarakhand</p>
+            <br>
+            <p><strong>Profile Summary: </strong>Developed a strong foundation in programming, computational thinking, 
+              problem-solving while actively participating in academic and extracurricular activities.</p>
+            <br>
+            <p><strong>Skills Gained:</strong> Computer Programming, Java Programming, Debugging, Microsoft Office, 
+              Canva, Teamwork, Communication, Critical Thinking, Decision-Making,  Problem Solving, Public Speaking, 
+              Time Management, Innovation & Creativity, Video Editing, Image Editing, Audio Editing.</p>
+          </div>
+        </details>
+        
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <div class="grid">
+          <a href="Experience/internships.html" class="card">
+            <h3>Internships</h3>
+            <p>View all internship experiences, projects, offer letters, and skills gained.</p>
+          </a>
+          <a href="Experience/parttime.html" class="card">
+            <h3>Part Time</h3>
+            <p>View all part-time work experiences.</p>
+          </a>
+          <a href="Experience/ambassador.html" class="card">
+            <h3>Student Ambassador</h3>
+            <p>View all student ambassador programs and community leadership roles.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="hackathon">
+      <div class="container">
+        <h2 class="section-title">Hackathons</h2>
+        <div class="grid">
+          
+         <a href="Hackathon/etai.html" class="card">
+            <h3>ET AI Hackathon</h3>
+            <p>Participated as a Team Leader. Focused on rapid prototyping, innovative problem-solving, and building AI-driven solutions under time constraints.</p>
+          </a>
+
+        <a href="Hackathon/etai2.html" class="card">
+            <h3>ET AI Hackathon 2.0</h3>
+            <p>Participated as a Team Leader. Focused on rapid prototyping, innovative problem-solving, and building AI-driven solutions under time constraints.</p>
+          </a>
+
+          <a href="Hackathon/adobe.html" class="card">
+            <h3>Adobe Hackathon</h3>
+            <p>Participated as a Team Leader. Focused on rapid prototyping, innovative problem-solving, and building AI-driven solutions under time constraints.</p>
+          </a>
+
+          <a href="Hackathon/sih.html" class="card">
+             <span class="badge-live">Live</span>
+             <h3>Smart India Hackathon</h3>
+             <p>Participated as a Team Leader. Focused on rapid prototyping, innovative problem-solving, and building AI-driven solutions under time constraints.</p>
+         </a>
+
+          <a href="Hackathon/sih.html" class="card">
+             <span class="badge-live">Live</span>
+             <h3>Smart India Hackathon</h3>
+             <p>Participated as a Team Leader. Focused on rapid prototyping, innovative problem-solving, and building AI-driven solutions under time constraints.</p>
+         </a>
+
+
+          <a href="Hackathon/sih.html" class="card">
+             <span class="badge-live">Live</span>
+             <h3>Smart India Hackathon</h3>
+             <p>Participated as a Team Leader. Focused on rapid prototyping, innovative problem-solving, and building AI-driven solutions under time constraints.</p>
+         </a>
+
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        
+        <div class="skills-grid">
+          
+          <!-- ROW 1 (Programming, Software, Technical) -->
+          <div class="skill-card">
+            <div class="skill-icon icon-green"></div>
+            <h3>Programming</h3>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Java</span>
+                  <span class="skill-level">Advanced</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-prog" style="width: 60%;"></div>
+                </div>
+              </div>
+              
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-level">Intermediate</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-prog" style="width: 75%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">C</span>
+                  <span class="skill-level">Intermediate</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-prog" style="width: 80%;"></div>
+                </div>
+              </div>
+              
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">C++</span>
+                  <span class="skill-level">Learning</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-prog" style="width: 60%;"></div>
+                </div>
+              </div>
+
+             <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">DSA</span>
+                  <span class="skill-level">Learning</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-prog" style="width: 65%;"></div>
+                </div>
+              </div>
+              
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">SQL</span>
+                  <span class="skill-level">Learning</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-prog" style="width: 40%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+                    
+
+          <div class="skill-card">
+            <div class="skill-icon icon-blue"></div>
+            <h3>Software Development</h3>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">HTML</span>
+                  <span class="skill-level">Proficient</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-soft" style="width: 60%;"></div>
+                </div>
+              </div>
+              
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">CSS</span>
+                  <span class="skill-level">Proficient</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-soft" style="width: 55%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-level">Basic</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-soft" style="width: 50%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Data Structure</span>
+                  <span class="skill-level">Basic</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-soft" style="width: 70%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="skill-card">
+            <div class="skill-icon icon-yellow"></div>
+            <h3>Technical Skills</h3>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Prompt Engineering</span>
+                  <span class="skill-level">Proficient</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-tech" style="width: 75%;"></div>
+                </div>
+              </div>
+              
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Artificial Intelligence</span>
+                  <span class="skill-level">Proficient</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-tech" style="width: 70%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Algorithmic Thinking</span>
+                  <span class="skill-level">Basic</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-tech" style="width: 85%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Code Optimization</span>
+                  <span class="skill-level">Basic</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-tech" style="width: 87%;"></div>
+                </div>
+              </div>
+
+             <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Software Development</span>
+                  <span class="skill-level">Proficient</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-tech" style="width: 65%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Debugger</span>
+                  <span class="skill-level">Proficient</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-tech" style="width: 83%;"></div>
+                </div>
+              </div>
+
+             <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Logical Thinking</span>
+                  <span class="skill-level">Proficient</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-tech" style="width: 85%;"></div>
+                </div>
+              </div>
+
+            <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Data Analysis</span>
+                  <span class="skill-level">Proficient</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-tech" style="width: 50%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- ROW 2 (Leadership, Design, Soft Skills) -->
+          <div class="skill-card">
+            <div class="skill-icon icon-pink"></div>
+            <h3>Leadership & Management Skills</h3>
+            <div class="skill-list">
+             
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Leadership</span>
+                  <span class="skill-level">Proficient</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-lead" style="width: 80%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Team Management</span>
+                  <span class="skill-level">Basic</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-lead" style="width: 90%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Time Management</span>
+                  <span class="skill-level">Basic</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-lead" style="width: 90%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon icon-red"></div>
+            <h3>Design & Productivity Tools</h3>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Microsoft Office</span>
+                  <span class="skill-level">Proficient</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-design" style="width: 70%;"></div>
+                </div>
+              </div>
+              
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Canva</span>
+                  <span class="skill-level">Proficient</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-design" style="width: 80%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Image Editing</span>
+                  <span class="skill-level">Basic</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-design" style="width: 85%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Audio Editing</span>
+                  <span class="skill-level">Basic</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-design" style="width: 83%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Video Editing</span>
+                  <span class="skill-level">Basic</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill fill-design" style="width: 80%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+              
+          <div class="skill-card">
+            <div class="skill-icon icon-orange"></div>
+            <h3>Soft Skills</h3>
+            <div class="soft-skills-container">
+              <span class="soft-skill-tag">Communication</span>
+              <span class="soft-skill-tag">Decision Making</span>
+              <span class="soft-skill-tag">Consistency</span>
+              <span class="soft-skill-tag">Adaptability</span>
+              <span class="soft-skill-tag">Presentation Skills</span>
+              <span class="soft-skill-tag">Public Speaking</span>
+              <span class="soft-skill-tag">Innovation and Creativity</span>
+              <span class="soft-skill-tag">Problem Solving</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  <section id="projects">
+  <div class="container">
+    
+    <div class="section-header">
+      <h2 class="section-title">Projects</h2>
+      <a href="project.html" class="view-all-link">ALL PROJECTS &rarr;</a>
+    </div>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Personal Portfolio PWA</h3>
+        <p>A fully responsive Progressive Web App built with HTML, CSS, and JS, featuring dynamic components and automated network-first cache updates.</p>
+      </div>
+
+      <div class="card">
+        <h3>Cafeteria Management System</h3>
+        <p>A management system project that optimizes daily cafeteria operations through efficient and structured programming.</p>
+      </div>
+      
+      <div class="card">
+        <h3>TiltGuard - Anti-Theft Tilt Detection System </h3>
+        <p>Developed a smart vehicle security prototype that detects unauthorized tilting or movement using a tilt sensor and immediately triggers an alert.</p>
+      </div>
+      
+      <div class="card">
+        <h3>Automatic Sensor-Based Dustbin</h3>
+        <p>An embedded project idea focused on automation using sensors to detect and open a dustbin without manual contact.</p>
+      </div>
+            
+      <div class="card">
+        <h3>Student Management System</h3>
+        <p>Centralized Student Data Management, Efficient Record Handling, Automation of Administrative Tasks, Data Accuracy and Consistency, User-Friendly Interface, Secure Data Storage.</p>
+      </div>
+
+      <div class="card">
+        <h3>Generative AI Explorations</h3>
+        <p>Collaborative development from events like Graph-E-Thon 3.0 and ET AI Hackathon 2.0, focusing on rapid prototyping and innovative problem-solving.</p>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+    
+<section id="certification">
+    <div class="container">
+        
+        <div class="section-header">
+          <h2 class="section-title">Certifications</h2>
+          <a href="certifications.html" class="view-all-link">ALL CERTIFICATIONS &rarr;</a>
+        </div>
+        
+        <div class="grid" id="all-cert-grid"></div>
+    </div>
+</section>
+
+    <script>
+    const certData = [
+    { title: 'Generative AI Foundations', imgSrc: 'Image/cert-genai.jpg', isFeatured: true },
+    { title: 'TCS iON Masterclasses', imgSrc: 'Image/cert-tcs.jpg', isFeatured: true },
+    { title: 'Power BI Specialization', imgSrc: 'Image/cert-powerbi.jpg', isFeatured: true },
+    { title: 'Wadhwani Skilling', imgSrc: 'Image/cert-wadhwani.jpg', isFeatured: true },
+    { title: 'Google Cloud Computing', imgSrc: 'Image/cert-gcp.jpg', isFeatured: true },
+    { title: 'Python Data Structures', imgSrc: 'Image/cert-python.jpg', isFeatured: true }
+];
+
+   function renderCerts() {
+    const allGrid = document.getElementById('all-cert-grid');
+    
+    // Clear the grid first
+    allGrid.innerHTML = '';
+
+    certData.forEach(c => {
+        // Build the card WITHOUT the badge HTML
+        const cardHTML = `
+            <div class="card">
+                <h3>${c.title}</h3>
+                <img src="${c.imgSrc}" alt="${c.title}">
+            </div>
+        `;
+        allGrid.innerHTML += cardHTML;
+    });
+}
+    
+document.addEventListener('DOMContentLoaded', renderCerts);
+</script>    
+
+<section id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        
+        <div class="social-cards">
+
+         <a href="https://github.com/Anmol-Gupta2007" target="_blank" rel="noopener noreferrer" class="social-card">
+            <div class="icon-box github">
+              <svg fill="currentColor" viewBox="0 0 24 24" width="28" height="28"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </div>
+            <div class="social-info">
+              <h4>GitHub</h4>
+              <p>@Anmol-Gupta2007</p>
+            </div>
+          </a>
+          
+          <a href="https://www.linkedin.com/in/anmolgupta2007" target="_blank" rel="noopener noreferrer" class="social-card">
+            <div class="icon-box linkedin">
+              <svg fill="currentColor" viewBox="0 0 24 24" width="28" height="28"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </div>
+            <div class="social-info">
+              <h4>LinkedIn</h4>
+              <p>@anmolgupta2007</p>
+            </div>
+          </a>
+
+          <a href="https://www.instagram.com/anmol15232025/" target="_blank" rel="noopener noreferrer" class="social-card">
+            <div class="icon-box instagram">
+              <svg fill="currentColor" viewBox="0 0 24 24" width="28" height="28"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </div>
+            <div class="social-info">
+              <h4>Instagram</h4>
+              <p>@anmol15232025</p>
+            </div>
+          </a>
+
+          <a href="contactform.html" class="social-card">
+            <div class="icon-box email">
+              <svg fill="currentColor" viewBox="0 0 24 24" width="28" height="28"><path d="M0 3v18h24v-18h-24zm21.518 2l-9.518 7.713-9.518-7.713h19.036zm-19.518 14v-11.817l10 8.104 10-8.104v11.817h-20z"/></svg>
+            </div>
+            <div class="social-info">
+              <h4>Email</h4>
+              <p>anmolgupta1523@gmail.com</p>
+            </div>
+          </a>
+
+         
+          
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Anmol Gupta. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.edu-card').forEach((detail) => {
+      detail.addEventListener('toggle', function () {
+        if (this.open) {
+          document.querySelectorAll('.edu-card').forEach((item) => {
+            if (item !== this) {
+              item.removeAttribute('open');
+            }
+          });
+        }
+      });
+    });
+
+    const words = ["AI Enthusiast", "Web Development", "Tech Enthusiast", "Programmer", "Problem Solver"];
+    let i = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+    const typeTarget = document.getElementById("typewriter");
+
+    function typeEffect() {
+      if (!typeTarget) return; 
+      
+      const currentWord = words[i];
+      
+      if (isDeleting) {
+        typeTarget.textContent = currentWord.substring(0, charIndex - 1);
+        charIndex--;
+      } else {
+        typeTarget.textContent = currentWord.substring(0, charIndex + 1);
+        charIndex++;
+      }
+
+      let typingSpeed = isDeleting ? 50 : 100;
+
+      if (!isDeleting && charIndex === currentWord.length) {
+        typingSpeed = 2000; 
+        isDeleting = true;
+      } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        i++;
+        if (i >= words.length) i = 0;
+        typingSpeed = 500; 
+      }
+
+      setTimeout(typeEffect, typingSpeed);
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      setTimeout(typeEffect, 1000);
+    });
+  </script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const skillItems = document.querySelectorAll('.skill-item');
+      
+      skillItems.forEach(item => {
+        const fillElement = item.querySelector('.progress-fill');
+        const levelElement = item.querySelector('.skill-level');
+        
+        if (fillElement && levelElement) {
+          const percentage = parseInt(fillElement.style.width, 10);
+          
+          let levelText = "";
+          if (percentage >= 81) {
+            levelText = "Advanced";
+          } else if (percentage >= 61) {
+            levelText = "Proficient";
+          } else if (percentage >= 31) {
+            levelText = "Intermediate";
+          } else {
+            levelText = "Basic";
+          }
+          
+          levelElement.textContent = levelText;
+        }
+      });
+    });
+  </script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js')
+          .then(registration => {
+            console.log('ServiceWorker registration successful with scope: ', registration.scope);
+          })
+          .catch(err => {
+            console.log('ServiceWorker registration failed: ', err);
+          });
+      });
+    }
+  </script>
+
+<script src="favicon.js"></script>
+  
+<script src="redesign.js" defer></script>
+<script src="fx.js" defer></script>
+</body>
+</html>

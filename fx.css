@@ -1,0 +1,96 @@
+/* Motion and visual layer. Delete the fx.css / fx.js tags to get the old look back. */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap');
+
+body { font-family: Inter, Arial, sans-serif; overflow-x: clip; }
+h1, h2, h3, .logo { font-family: 'Space Grotesk', Inter, sans-serif; }
+p { text-align: left !important; }
+@media (max-width: 800px) { .hero p { text-align: center !important; } }
+
+/* background */
+#fx-net { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+.fx-blob { position: fixed; width: 46vmax; height: 46vmax; border-radius: 50%; z-index: -2; pointer-events: none;
+  opacity: .22; background: radial-gradient(circle, var(--c), transparent 65%); animation: fx-drift 18s ease-in-out infinite alternate; }
+@keyframes fx-drift { to { transform: translate(var(--x), var(--y)) scale(1.25); } }
+
+#fx-progress { position: fixed; top: 0; left: 0; height: 3px; width: 100%; z-index: 300; transform-origin: 0 50%;
+  transform: scaleX(0); background: linear-gradient(90deg, #38bdf8, #818cf8, #c026d3); }
+
+/* gradient text */
+.hero-name span.last, .page-title, .logo {
+  background: linear-gradient(90deg, #38bdf8, #818cf8, #e879f9, #38bdf8); background-size: 250% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent !important; animation: fx-shine 6s linear infinite; }
+@keyframes fx-shine { to { background-position: 250% 0; } }
+
+.nav-links a { position: relative; font-size: .85rem; font-weight: 600; letter-spacing: .5px; color: #cbd5e1; }
+.nav-links a:hover { text-decoration: none; color: #fff; }
+.nav-links a::after { content: ''; position: absolute; left: 0; right: 0; bottom: -4px; height: 2px; background: #38bdf8;
+  transform: scaleX(0); transition: transform .25s; }
+.nav-links a:hover::after, .nav-links a.fx-active::after { transform: scaleX(1); }
+.nav-links a.fx-active { color: #38bdf8; }
+
+.btn:hover { transform: translateY(-3px); }
+
+/* cards */
+.card, .skill-card, .social-card, .project-card, .cert-card { backdrop-filter: blur(6px); }
+.fx-glow { position: relative; }
+.fx-glow::after { content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s;
+  background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgba(129,140,248,.18), transparent 70%); }
+.fx-glow:hover::after { opacity: 1; }
+a.card:hover, .social-card:hover { box-shadow: 0 14px 34px rgba(56,189,248,.18); }
+.card img { transition: transform .4s; }
+.card:hover img { transform: scale(1.04); }
+
+/* scroll reveal ("translate" so it never fights hover transforms) */
+.fx-reveal { opacity: 0; translate: 0 36px; transition: opacity .7s, translate .7s cubic-bezier(.2,.7,.2,1) !important; }
+.fx-reveal.fx-in { opacity: 1; translate: 0 0; }
+
+.progress-fill { transition: width 1.2s cubic-bezier(.2,.7,.2,1); }
+
+.profile-img { animation: fx-float 6s ease-in-out infinite; }
+@keyframes fx-float { 50% { translate: 0 -14px; } }
+
+/* draggable orb with orbiting tags */
+.circle-wrapper { touch-action: pan-y; }
+.fx-orb { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; cursor: grab; touch-action: none;
+  width: 320px; height: 320px; margin: auto; transition: translate .7s cubic-bezier(.3,1.6,.5,1); user-select: none; }
+.fx-orb.fx-drag { cursor: grabbing; transition: none; }
+.fx-orbit { position: absolute; inset: 0; margin: auto; width: 0; height: 0; animation: fx-spin 24s linear infinite; pointer-events: none; z-index: 3; }
+.fx-orbit span { position: absolute; transform: rotate(var(--a)) translate(185px) rotate(calc(var(--a) * -1)); }
+.fx-orbit b { position: absolute; translate: -50% -50%; animation: fx-spin 24s linear infinite reverse; white-space: nowrap;
+  font-size: .8rem; padding: 6px 12px; border-radius: 999px; background: #0b1224; border: 1px solid rgba(56,189,248,.45); color: #e0f2fe; }
+@keyframes fx-spin { to { rotate: 360deg; } }
+
+/* moving skills strip */
+.fx-marquee { overflow: hidden; border-block: 1px solid #1f2937; padding: 16px 0; background: rgba(15,23,42,.55);
+  mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
+.fx-marquee div { display: flex; width: max-content; animation: fx-slide 30s linear infinite; }
+.fx-marquee:hover div { animation-play-state: paused; }
+.fx-marquee span { font: 600 1.1rem 'Space Grotesk', sans-serif; color: #94a3b8; padding: 0 22px; white-space: nowrap; }
+.fx-marquee span::after { content: '✦'; color: #c026d3; margin-left: 44px; }
+@keyframes fx-slide { to { transform: translateX(-50%); } }
+
+#fx-top { position: fixed; right: 18px; bottom: 18px; width: 46px; height: 46px; border-radius: 50%; border: 0; cursor: pointer; z-index: 200;
+  font-size: 1.3rem; color: #020617; background: linear-gradient(135deg, #38bdf8, #818cf8); opacity: 0; visibility: hidden; transition: .3s; }
+#fx-top.fx-show { opacity: 1; visibility: visible; }
+
+#fx-menu { display: none; background: none; border: 1px solid #334155; border-radius: 10px; color: #fff; font-size: 1.3rem; padding: 4px 12px; cursor: pointer; }
+@media (max-width: 800px) {
+  header { padding: 14px 0; }
+  .logo { font-size: 1.5rem; }
+  .fx-has-menu .nav { justify-content: space-between; }
+  #fx-menu { display: block; }
+  .fx-has-menu .nav-links { display: none; width: 100%; flex-direction: column; align-items: center; gap: 14px; padding: 10px 0; }
+  .fx-has-menu .nav-links.fx-open { display: flex; }
+  .hero { padding: 56px 0; }
+  .circle-wrapper { min-height: 380px; }
+  .fx-orb { width: 260px; height: 260px; }
+  .fx-orbit span { transform: rotate(var(--a)) translate(135px) rotate(calc(var(--a) * -1)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+@media (max-width: 500px) {
+  .typewriter-container { flex-wrap: wrap; font-size: .9rem; }
+  .typewriter-container .dot { margin: 0 6px; }
+}

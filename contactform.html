@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Form</title>
+  <link rel="icon" type="image/png" href="Image/photo.png"><script async src="https://www.googletagmanager.com/gtag/js?id=G-7M5BSF0L7H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-7M5BSF0L7H');
+</script>
+  <style>
+    :root {
+      --bg-dark: #06080d;
+      --box-bg: #111420; 
+      --input-bg: #151722;
+      --border-color: #1f2232;
+      --text-muted: #62728a; 
+      --text-light: #e2e8f0;
+      --gradient-start: #00f2fe;
+      --gradient-end: #4facfe;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    /* New container to hold both the button and the form */
+    .main-container {
+      width: 100%;
+      max-width: 550px;
+    }
+
+    .form-box {
+      width: 100%;
+      background-color: var(--box-bg);
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      position: relative;
+    }
+
+    /* The exact blue link styling from your other pages */
+    .back-btn {
+      display: inline-block;
+      margin-bottom: 25px;
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 20px;
+    }
+
+    .back-btn:hover {
+      color: white;
+    }
+
+    .form-group {
+      margin-bottom: 24px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      font-size: 0.75rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    input, textarea {
+      background-color: var(--input-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 16px;
+      color: var(--text-light);
+      font-size: 1rem;
+      outline: none;
+      transition: border-color 0.3s ease;
+    }
+
+    input::placeholder, textarea::placeholder {
+      color: #3b4255; 
+    }
+
+    input:focus, textarea:focus {
+      border-color: #4facfe;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 140px;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 16px;
+      border: none;
+      border-radius: 30px;
+      background: linear-gradient(90deg, var(--gradient-start), var(--gradient-end));
+      color: #000;
+      font-weight: 600;
+      font-size: 1.05rem;
+      cursor: pointer;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      margin-top: 10px;
+    }
+
+    .submit-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(0, 242, 254, 0.25);
+    }
+
+    #status-msg {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 0.9rem;
+      color: #4ade80;
+      display: none;
+    }
+  </style>
+<link rel="stylesheet" href="fx.css">
+</head>
+<body>
+
+  <div class="main-container">
+    
+    <a href="index.html" class="back-btn">← Back to Portfolio</a>
+    
+    <div class="form-box">
+      <form id="contact-form" name="google-sheet-form">
+        
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="John Doe" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="john@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Hey Anmol, I wanted to reach out about..." required></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn" id="submit-btn">
+          <span>Send Message</span>
+          <svg fill="#000000" viewBox="0 0 24 24" width="22" height="22">
+            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+          </svg>
+        </button>
+
+        <div id="status-msg">Message sent successfully!</div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbzkl5dxyeN9X34p2D-BieSgSuWLik2mRX8TovCgukDCIhWkc7vKLmUyjGye9bn3HkDx/exec';
+    
+    const form = document.forms['google-sheet-form'];
+    const btn = document.getElementById('submit-btn');
+    const statusMsg = document.getElementById('status-msg');
+    const originalBtnContent = btn.innerHTML;
+
+    form.addEventListener('submit', e => {
+      e.preventDefault(); 
+      
+      btn.innerHTML = 'Sending...';
+      btn.style.opacity = '0.7';
+
+      fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+        .then(response => {
+          statusMsg.style.display = 'block';
+          form.reset();
+          btn.innerHTML = originalBtnContent;
+          btn.style.opacity = '1';
+          
+          setTimeout(() => {
+            statusMsg.style.display = 'none';
+          }, 4000);
+        })
+        .catch(error => {
+          console.error('Error!', error.message);
+          btn.innerHTML = 'Error. Try Again.';
+          btn.style.opacity = '1';
+          
+          setTimeout(() => {
+            btn.innerHTML = originalBtnContent;
+          }, 3000);
+        });
+    });
+  </script>
+
+<script src="favicon.js"></script>
+  
+<script src="fx.js" defer></script>
+</body>
+</html>
