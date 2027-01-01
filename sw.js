@@ -1,4 +1,4 @@
-const CACHE_NAME = 'anmol-portfolio-v3-redesign'; 
+const CACHE_NAME = 'anmol-portfolio-v4-contact'; 
 
 const urlsToCache = [
   './',
